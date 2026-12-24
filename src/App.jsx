@@ -41,8 +41,6 @@ function App() {
         <div className="user-card" key={user.id}>
           <h3>{user.name}</h3>
           <p>Email: {user.email}</p>
-          <p>Username: {user.username}</p>
-          <p>Website: {user.website}</p>
         </div>
       ))}
     </div>
